@@ -85,24 +85,6 @@ export default function About() {
               </div>
             </AnimatedItem>
 
-            <AnimatedItem>
-              <div className="mx-auto mt-14 max-w-[680px] text-left">
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.25em] text-fg-dark/60">
-                  {t.about.approachHeading}
-                </p>
-                <ol className="mt-4 divide-y divide-black/10 border-y border-black/10">
-                  {t.about.approach.map((item, i) => (
-                    <li
-                      key={item}
-                      className="flex gap-5 py-3.5 text-sm leading-relaxed text-fg-dark/80 md:text-base"
-                    >
-                      <span className="font-mono text-xs tabular-nums text-fg-dark/45">0{i + 1}</span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            </AnimatedItem>
           </div>
         </AnimatedSection>
       </div>

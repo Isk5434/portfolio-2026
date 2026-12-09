@@ -356,8 +356,8 @@ export default function Works() {
                       {t.works.status[w.status]}
                     </span>
                   </p>
-                  <p className="mt-4 text-sm leading-relaxed text-fg/80 md:text-base">{copy.summary}</p>
 
+                  {/* The lead-in sentence stays hidden until "Details" is opened. */}
                   <details className="group mt-5 border-t border-line">
                     <summary className="flex cursor-pointer list-none items-center justify-between py-4 font-mono text-[11px] uppercase tracking-[0.25em] text-fg/80 transition-colors hover:text-accent [&::-webkit-details-marker]:hidden">
                       {t.works.details}
@@ -365,6 +365,7 @@ export default function Works() {
                         +
                       </span>
                     </summary>
+                    <p className="pb-5 text-sm leading-relaxed text-fg/90 md:text-base">{copy.summary}</p>
                     <dl className="space-y-5 pb-6 text-sm leading-relaxed text-fg/80">
                       <div>
                         <dt className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted">

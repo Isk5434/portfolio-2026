@@ -66,8 +66,6 @@ export interface Dictionary {
     eyebrow: string;
     bio: string[];
     index: [string, string][];
-    approachHeading: string;
-    approach: string[];
   };
   skills: {
     heading: string;
@@ -176,14 +174,6 @@ const dictionaries: Record<Locale, Dictionary> = {
         ["拠点", "日本・東海地方"],
         ["立場", "大学生／エンジニアインターン／個人事業主"],
         ["目標", "Forward Deployed Engineer"],
-      ],
-      approachHeading: "大切にしていること",
-      approach: [
-        "現場の要望を、画面・会話機能・判定機能などの具体的な機能に落とし込む。",
-        "顧客との定例で、担当機能の説明・検証結果の報告・改善提案まで行う。",
-        "モデルを動かすだけで終わらせず、比較評価と失敗分析に取り組む。",
-        "Webアプリケーションとモデル学習の両方に、実務で関わる。",
-        "外部OSSへの貢献を通じて、既存コードを読み解き、開発者と協働する。",
       ],
     },
     skills: {
@@ -335,6 +325,12 @@ const dictionaries: Record<Locale, Dictionary> = {
       related: "関連プロジェクト",
       items: [
         {
+          period: "2026.12 —",
+          org: "株式会社LayerX",
+          role: "FDE（インターン）",
+          summary: "2026年12月からインターンとして参加しています。",
+        },
+        {
           period: "2026 —",
           org: "株式会社EQUES",
           role: "Engineer（インターン）",
@@ -342,10 +338,10 @@ const dictionaries: Record<Locale, Dictionary> = {
             "東京大学松尾研発のスタートアップ。Physical AI関連の案件で、基盤モデルの追加学習、評価基盤、データ収集に関わっています。",
         },
         {
-          period: "2026.05 —",
+          period: "2026.05 — 2026.11",
           org: "株式会社フィジカルAI総合研究所",
           role: "R&D Engineer（インターン）",
-          summary: "SO-101ロボットアームを用いたPhysical AIの研究開発に参画しています。",
+          summary: "SO-101ロボットアームを用いたPhysical AIの研究開発に参画しました。",
           work: "physical-ai",
         },
         {
@@ -373,6 +369,15 @@ const dictionaries: Record<Locale, Dictionary> = {
           label: "受賞・知的財産",
           items: [
             {
+              when: "2026.11.30",
+              title: "東京大学 松尾・岩澤研究室 Physical AI 応用編1（2026 Summer） 優秀賞",
+              note: "東京大学大学院工学系研究科 松尾・岩澤研究室が主宰する講座で、特に優秀な成績を修めたとして表彰されました。",
+              image: {
+                src: "/achievements/utokyo-physical-ai-applied1-award.jpg",
+                alt: "優秀賞 賞状（東京大学 Physical AI 応用編1 2026 Summer）",
+              },
+            },
+            {
               when: "2026.07",
               title: "意匠登録 第1832319号「ダンベル用シャフト」",
               note: "左右非対称の山状形状を持つダンベルシャフトのデザイン。意匠の創作者・意匠権者として登録（2026年7月16日）。",
@@ -382,9 +387,13 @@ const dictionaries: Record<Locale, Dictionary> = {
               },
             },
             {
-              when: "受賞",
-              title: "デザインパテントコンテスト 優秀賞",
+              when: "2026.03.16",
+              title: "デザインパテントコンテスト 優秀賞（意匠登録出願支援対象）",
               note: "主催：文部科学省・特許庁・日本弁理士会・独立行政法人工業所有権情報・研修館。上記ダンベル用シャフトのデザインで受賞し、形状のアイデアを具体化して、知的財産として保護する経験を得ました。",
+              image: {
+                src: "/achievements/design-patent-contest-award.jpg",
+                alt: "賞状 令和7年度デザインパテントコンテスト 優秀賞（意匠登録出願支援対象）",
+              },
             },
             { when: "入賞", title: "NTT系企業のLLMハッカソン 入賞" },
             { when: "決勝進出", title: "東京大学 松尾・岩澤研究室 LLM講座 決勝進出" },
@@ -408,6 +417,14 @@ const dictionaries: Record<Locale, Dictionary> = {
             { when: "修了", title: "三菱UFJ主催 顧客価値共創プログラム" },
             { when: "受講", title: "松尾研 Physical AI 基礎編" },
             { when: "2026.09", title: "松尾研 Physical AI 応用編1 課題提出" },
+            {
+              when: "2026.11.30",
+              title: "東京大学 松尾・岩澤研究室 Physical AI 応用編1（2026 Summer） 修了",
+              image: {
+                src: "/achievements/utokyo-physical-ai-applied1-completion.jpg",
+                alt: "修了証（東京大学 Physical AI 応用編1 2026 Summer）",
+              },
+            },
           ],
         },
       ],
@@ -450,14 +467,6 @@ const dictionaries: Record<Locale, Dictionary> = {
         ["Based", "Tokai region, Japan"],
         ["Status", "Student / Engineering intern / Sole proprietor"],
         ["Goal", "Forward Deployed Engineer"],
-      ],
-      approachHeading: "How I work",
-      approach: [
-        "Turn requests from the field into concrete features — screens, conversations, classifiers.",
-        "Present my features, report test results, and propose improvements in regular client meetings.",
-        "Go beyond getting a model to run: compare, evaluate, and analyse failures.",
-        "Work hands-on with both web applications and model training.",
-        "Read existing code and collaborate with maintainers through open-source contributions.",
       ],
     },
     skills: {
@@ -609,6 +618,12 @@ const dictionaries: Record<Locale, Dictionary> = {
       related: "Project",
       items: [
         {
+          period: "2026.12 —",
+          org: "LayerX",
+          role: "FDE (Intern)",
+          summary: "Joined as an intern in December 2026.",
+        },
+        {
           period: "2026 —",
           org: "EQUES",
           role: "Engineer (Intern)",
@@ -616,10 +631,10 @@ const dictionaries: Record<Locale, Dictionary> = {
             "A startup from the Matsuo Lab at the University of Tokyo. I work on Physical AI projects, contributing to foundation-model fine-tuning, evaluation infrastructure, and data collection.",
         },
         {
-          period: "2026.05 —",
+          period: "2026.05 — 2026.11",
           org: "フィジカルAI総合研究所",
           role: "R&D Engineer (Intern)",
-          summary: "Physical AI research and development using the SO-101 robot arm.",
+          summary: "Took part in Physical AI research and development using the SO-101 robot arm.",
           work: "physical-ai",
         },
         {
@@ -647,6 +662,15 @@ const dictionaries: Record<Locale, Dictionary> = {
           label: "Awards & IP",
           items: [
             {
+              when: "2026.11.30",
+              title: "Physical AI Advanced 1 (2026 Summer), Matsuo-Iwasawa Lab, University of Tokyo — Award of Excellence",
+              note: "Awarded for outstanding results in the course run by the Matsuo-Iwasawa Lab, Graduate School of Engineering, University of Tokyo.",
+              image: {
+                src: "/achievements/utokyo-physical-ai-applied1-award.jpg",
+                alt: "Award of Excellence certificate, Physical AI Advanced 1 (2026 Summer), University of Tokyo",
+              },
+            },
+            {
               when: "2026.07",
               title: "Design Registration No. 1832319 — Dumbbell shaft",
               note: "A dumbbell shaft design with an asymmetric, ridged profile. Registered on 16 July 2026, with me as creator and right holder.",
@@ -656,9 +680,13 @@ const dictionaries: Record<Locale, Dictionary> = {
               },
             },
             {
-              when: "Award",
-              title: "Design Patent Contest — Award of Excellence",
+              when: "2026.03.16",
+              title: "Design Patent Contest — Award of Excellence (selected for design registration filing support)",
               note: "Organised by MEXT, the Japan Patent Office, the Japan Patent Attorneys Association, and INPIT. Awarded for the dumbbell shaft design above — turning a shape idea into something concrete and protecting it as intellectual property.",
+              image: {
+                src: "/achievements/design-patent-contest-award.jpg",
+                alt: "Award certificate, FY2025 Design Patent Contest — Award of Excellence",
+              },
             },
             { when: "Award", title: "Prize winner, LLM hackathon hosted by an NTT group company" },
             { when: "Finalist", title: "LLM course competition, Matsuo-Iwasawa Lab, University of Tokyo" },
@@ -682,6 +710,14 @@ const dictionaries: Record<Locale, Dictionary> = {
             { when: "Completed", title: "Customer Value Co-Creation Program — hosted by MUFG" },
             { when: "Attended", title: "Physical AI Fundamentals — Matsuo Lab" },
             { when: "2026.09", title: "Physical AI Advanced 1 — assignment submitted" },
+            {
+              when: "2026.11.30",
+              title: "Physical AI Advanced 1 (2026 Summer), Matsuo-Iwasawa Lab, University of Tokyo — Completed",
+              image: {
+                src: "/achievements/utokyo-physical-ai-applied1-completion.jpg",
+                alt: "Certificate of completion, Physical AI Advanced 1 (2026 Summer), University of Tokyo",
+              },
+            },
           ],
         },
       ],
