@@ -307,6 +307,9 @@ export default function Hero() {
                 transition: "opacity 500ms ease",
               }}
             >
+              {/* The visible title is just "Portfolio"; the name is read by
+                  screen readers and search engines as part of the heading. */}
+              <span className="sr-only">石川潮早 (Usa Ishikawa) — </span>
               Portfolio
             </h1>
             <p

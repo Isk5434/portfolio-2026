@@ -1,0 +1,56 @@
+# 石川潮早 (Usa Ishikawa) — Portfolio
+
+> 石川潮早（Usa Ishikawa）は、名古屋市立大学 人文社会学部に在籍する大学2年生のエンジニア（2029年3月卒業予定）。LLM・Webアプリケーション・Physical AIの開発に取り組み、複数の企業でエンジニアインターンとして活動している。将来の目標は Forward Deployed Engineer（FDE）。
+> Usa Ishikawa (石川潮早) is a second-year university student engineer at Nagoya City University (School of Humanities and Social Sciences), working on LLMs, web applications, and Physical AI, and interning as an engineer at several companies. Goal: Forward Deployed Engineer.
+
+- Portfolio: https://isk5434.github.io/portfolio-2026/
+- GitHub: https://github.com/isk5434
+- Based in: Tokai region, Japan
+
+## Profile
+
+- Name: 石川潮早 / 石川 潮早 / Usa Ishikawa
+- Role: AI / Full-Stack Engineer (university student, engineering intern, sole proprietor)
+- University: 名古屋市立大学 人文社会学部 (Nagoya City University), 2nd year
+
+## Projects
+
+- Show-Harness Contribution (OSS): Added the SO-101 robot arm (LeRobot, 5-DoF) as a simulated embodiment on the Isaac Lab Sim-to-Real SO-101 Workshop to NUS Show Lab's VLM-based robot control framework. PR #6 merged in October 2026. External contribution. https://github.com/showlab/Show-Harness/pull/6
+- AI for jewelry retail & production (FriSti, intern, 2026.04–): hand-image classification with MediaPipe, logistic regression and SVM; LLM Q&A on OpenAI / Gemini APIs; support for suggesting production steps.
+- LLM role-play training app (Brain-Plus, intern, 2026.03–): screens, AI conversation and feedback features, prompt design, Gemini API.
+- Physical AI R&D with SO-101 (フィジカルAI総合研究所, intern, 2026.05–2026.11): Isaac Sim environment, teleoperation data collection, Qwen-family VLM + ACT control model, fine-tuning, reinforcement learning, rollout evaluation.
+- LLM fine-tuning & evaluation: SFT and PEFT / LoRA on Qwen2.5-7B and Qwen3-4B; evaluation on DBBench and ALFWorld.
+- MARO website: website of MARO, a supporter group of the Nagoya City Museum; built solo with Next.js, TypeScript, Three.js, microCMS, Cloudflare Pages. https://maroinu.pages.dev/
+- Portfolio 2026: this site (Next.js, canvas frame-sequence scroll animation, JA / EN).
+
+## Experience
+
+- EQUES (engineering intern, 2026–)
+- LayerX (FDE intern, 2026.12–)
+- フィジカルAI総合研究所 (R&D Engineer intern, 2026.05–2026.11)
+- FriSti (Full-Stack Engineer intern, 2026.04–)
+- Brain-Plus (AI Full-Stack Engineer intern, 2026.03–)
+
+## Awards & IP
+
+- 意匠登録 第1832319号「ダンベル用シャフト」(Design Registration No. 1832319, registered 2026-07-16; creator and right holder)
+- Physical AI 応用編1 (2026 Summer) 優秀賞 (Award of Excellence, Matsuo-Iwasawa Lab, University of Tokyo; 2026-11-30)
+- デザインパテントコンテスト 優秀賞 (Design Patent Contest, Award of Excellence, 2026-03-16; organised by MEXT, the Japan Patent Office, the Japan Patent Attorneys Association, and INPIT)
+- Prize winner, LLM hackathon hosted by an NTT group company
+- Finalist, LLM course competition, Matsuo-Iwasawa Lab, University of Tokyo
+
+## Courses
+
+Matsuo-Iwasawa Lab, University of Tokyo (completed):
+
+- GCI
+- Physical AI Fundamentals
+- Physical AI Advanced 1 (2026 Summer) — completed, with Award of Excellence
+- LLM Course — Advanced
+- AI Management Endowed Course 2026
+- Deep Learning Fundamentals
+- Financial Market Trading & Machine Learning
+
+Other:
+
+- 三菱UFJ主催 顧客価値共創プログラム (completed)
