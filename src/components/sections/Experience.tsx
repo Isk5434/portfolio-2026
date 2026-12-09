@@ -3,6 +3,8 @@
 import { AnimatedSection, AnimatedItem } from "@/components/ui/AnimatedSection";
 import { useLocale, workNumber } from "@/lib/i18n";
 
+const PUBLIC_BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 export default function Experience() {
   const { t } = useLocale();
 
@@ -24,9 +26,25 @@ export default function Experience() {
               key={e.org}
               className="grid gap-2 border-b border-line py-7 md:grid-cols-[220px_1fr] md:gap-8"
             >
-              <span className="font-mono text-xs tabular-nums tracking-wider text-accent">
-                {e.period}
-              </span>
+              <div className="flex flex-col items-start gap-3">
+                {e.period && (
+                  <span className="font-mono text-xs tabular-nums tracking-wider text-accent">
+                    {e.period}
+                  </span>
+                )}
+                {e.logo && (
+                  // Logos are designed for light backgrounds, so they sit on a white plate.
+                  <span className="inline-flex h-12 w-[132px] items-center justify-center bg-white px-3 py-2">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={`${PUBLIC_BASE_PATH}${e.logo}`}
+                      alt={e.org}
+                      loading="lazy"
+                      className={`max-h-full max-w-full object-contain ${e.logoInvert ? "brightness-0" : ""}`}
+                    />
+                  </span>
+                )}
+              </div>
               <div className="max-w-[64ch]">
                 <h3 className="text-xl font-medium tracking-tight md:text-2xl">{e.org}</h3>
                 <p className="mt-1 font-mono text-[11px] uppercase tracking-[0.2em] text-muted">

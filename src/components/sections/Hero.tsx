@@ -278,6 +278,14 @@ export default function Hero() {
           }`}
         />
 
+        {/* Halftone dot-screen over the frame sequence on phones only (hidden from
+            md up) — same dot size/strength as the Contact ("LET'S TALK") screen.
+            EXPERIMENT: delete this div to revert. */}
+        <div
+          aria-hidden
+          className="dot-screen pointer-events-none absolute inset-0 z-[1] opacity-70 md:hidden"
+        />
+
         {/* legibility scrim */}
         <div className="pointer-events-none absolute inset-0 z-[2] bg-gradient-to-b from-black/40 via-transparent to-black/75" />
 

@@ -94,7 +94,12 @@ export interface Dictionary {
     subtitle: string;
     related: string;
     items: {
-      period: string;
+      /** Omitted when the start date is not shown. */
+      period?: string;
+      /** Company logo under /public (shown on a light plate). */
+      logo?: string;
+      /** The logo file is white-on-transparent; render it black on the light plate. */
+      logoInvert?: boolean;
       org: string;
       role: string;
       summary: string;
@@ -334,12 +339,13 @@ const dictionaries: Record<Locale, Dictionary> = {
       items: [
         {
           period: "2026.12 —",
+          logo: "/logos/layerx.svg",
           org: "株式会社LayerX",
           role: "FDE（インターン）",
           summary: "2026年12月からインターンとして参加しています。",
         },
         {
-          period: "2026 —",
+          logo: "/logos/eques.svg",
           org: "株式会社EQUES",
           role: "Engineer（インターン）",
           summary:
@@ -347,13 +353,15 @@ const dictionaries: Record<Locale, Dictionary> = {
         },
         {
           period: "2026.05 — 2026.11",
+          logo: "/logos/physicalai.png",
+          logoInvert: true,
           org: "株式会社フィジカルAI総合研究所",
           role: "R&D Engineer（インターン）",
           summary: "SO-101ロボットアームを用いたPhysical AIの研究開発に参画しました。",
           work: "physical-ai",
         },
         {
-          period: "2026.04 —",
+          logo: "/logos/fristi.webp",
           org: "株式会社FriSti",
           role: "Full-Stack Engineer（インターン）",
           summary:
@@ -361,7 +369,6 @@ const dictionaries: Record<Locale, Dictionary> = {
           work: "jewelry",
         },
         {
-          period: "2026.03 —",
           org: "Brain-Plus",
           role: "AI Full-Stack Engineer（インターン）",
           summary: "LLMを活用したロールプレイ型の練習・成長支援アプリの開発に参画しています。",
@@ -638,12 +645,13 @@ const dictionaries: Record<Locale, Dictionary> = {
       items: [
         {
           period: "2026.12 —",
+          logo: "/logos/layerx.svg",
           org: "LayerX",
           role: "FDE (Intern)",
           summary: "Joined as an intern in December 2026.",
         },
         {
-          period: "2026 —",
+          logo: "/logos/eques.svg",
           org: "EQUES",
           role: "Engineer (Intern)",
           summary:
@@ -651,13 +659,15 @@ const dictionaries: Record<Locale, Dictionary> = {
         },
         {
           period: "2026.05 — 2026.11",
+          logo: "/logos/physicalai.png",
+          logoInvert: true,
           org: "フィジカルAI総合研究所",
           role: "R&D Engineer (Intern)",
           summary: "Took part in Physical AI research and development using the SO-101 robot arm.",
           work: "physical-ai",
         },
         {
-          period: "2026.04 —",
+          logo: "/logos/fristi.webp",
           org: "FriSti",
           role: "Full-Stack Engineer (Intern)",
           summary:
@@ -665,7 +675,6 @@ const dictionaries: Record<Locale, Dictionary> = {
           work: "jewelry",
         },
         {
-          period: "2026.03 —",
           org: "Brain-Plus",
           role: "AI Full-Stack Engineer (Intern)",
           summary: "Development of an LLM-powered role-play app for practice and skill development.",
