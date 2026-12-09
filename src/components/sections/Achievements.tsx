@@ -1,5 +1,6 @@
 "use client";
 
+import { Check } from "@phosphor-icons/react";
 import { AnimatedSection, AnimatedItem } from "@/components/ui/AnimatedSection";
 import { useLocale } from "@/lib/i18n";
 
@@ -43,21 +44,44 @@ export default function Achievements() {
                   {item.note && (
                     <p className="mt-2 text-sm leading-relaxed text-fg/70">{item.note}</p>
                   )}
-                  {item.image && (
-                    <a
-                      href={publicPath(item.image.src)}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-5 block w-full max-w-[280px] border border-line transition-opacity hover:opacity-80"
+                  {item.tags && (
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {item.tags.map((tag) => (
+                        <li
+                          key={tag}
+                          className="inline-flex items-center gap-1.5 border border-line px-2.5 py-1 font-mono text-[11px] tracking-[0.08em] text-fg/85"
+                        >
+                          <Check weight="bold" aria-hidden className="h-3 w-3 shrink-0 text-accent" />
+                          {tag}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {item.images && (
+                    // One image keeps the compact size; two or more split the width evenly side by side.
+                    <div
+                      className={`mt-5 grid gap-3 ${
+                        item.images.length > 1 ? "max-w-[560px] grid-cols-2" : "max-w-[280px] grid-cols-1"
+                      }`}
                     >
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={publicPath(item.image.src)}
-                        alt={item.image.alt}
-                        loading="lazy"
-                        className="block h-auto w-full"
-                      />
-                    </a>
+                      {item.images.map((img) => (
+                        <a
+                          key={img.src}
+                          href={publicPath(img.src)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="block w-full border border-line transition-opacity hover:opacity-80"
+                        >
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img
+                            src={publicPath(img.src)}
+                            alt={img.alt}
+                            loading="lazy"
+                            className="block h-auto w-full"
+                          />
+                        </a>
+                      ))}
+                    </div>
                   )}
                 </div>
               </AnimatedItem>

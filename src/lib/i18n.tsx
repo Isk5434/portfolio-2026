@@ -106,7 +106,15 @@ export interface Dictionary {
     subtitle: string;
     groups: {
       label: string;
-      items: { when: string; title: string; note?: string; image?: { src: string; alt: string } }[];
+      items: {
+        when: string;
+        title: string;
+        note?: string;
+        /** Short labels shown as "completed" chips under the title. */
+        tags?: string[];
+        /** One or more certificate images; two or more are laid out side by side. */
+        images?: { src: string; alt: string }[];
+      }[];
     }[];
   };
   contact: {
@@ -370,30 +378,40 @@ const dictionaries: Record<Locale, Dictionary> = {
           items: [
             {
               when: "2026.11.30",
-              title: "東京大学 松尾・岩澤研究室 Physical AI 応用編1（2026 Summer） 優秀賞",
-              note: "東京大学大学院工学系研究科 松尾・岩澤研究室が主宰する講座で、特に優秀な成績を修めたとして表彰されました。",
-              image: {
-                src: "/achievements/utokyo-physical-ai-applied1-award.jpg",
-                alt: "優秀賞 賞状（東京大学 Physical AI 応用編1 2026 Summer）",
-              },
+              title: "東京大学 松尾・岩澤研究室 Physical AI 応用編1（2026 Summer） 優秀賞・修了",
+              note: "東京大学大学院工学系研究科 松尾・岩澤研究室が主宰する講座を修了し、特に優秀な成績を修めたとして優秀賞を受賞しました。",
+              images: [
+                {
+                  src: "/achievements/utokyo-physical-ai-applied1-award.jpg",
+                  alt: "優秀賞 賞状（東京大学 Physical AI 応用編1 2026 Summer）",
+                },
+                {
+                  src: "/achievements/utokyo-physical-ai-applied1-completion.jpg",
+                  alt: "修了証（東京大学 Physical AI 応用編1 2026 Summer）",
+                },
+              ],
             },
             {
               when: "2026.07",
               title: "意匠登録 第1832319号「ダンベル用シャフト」",
               note: "左右非対称の山状形状を持つダンベルシャフトのデザイン。意匠の創作者・意匠権者として登録（2026年7月16日）。",
-              image: {
-                src: "/achievements/design-registration-1832319.jpg",
-                alt: "意匠登録証 第1832319号（ダンベル用シャフト）",
-              },
+              images: [
+                {
+                  src: "/achievements/design-registration-1832319.jpg",
+                  alt: "意匠登録証 第1832319号（ダンベル用シャフト）",
+                },
+              ],
             },
             {
               when: "2026.03.16",
               title: "デザインパテントコンテスト 優秀賞（意匠登録出願支援対象）",
               note: "主催：文部科学省・特許庁・日本弁理士会・独立行政法人工業所有権情報・研修館。上記ダンベル用シャフトのデザインで受賞し、形状のアイデアを具体化して、知的財産として保護する経験を得ました。",
-              image: {
-                src: "/achievements/design-patent-contest-award.jpg",
-                alt: "賞状 令和7年度デザインパテントコンテスト 優秀賞（意匠登録出願支援対象）",
-              },
+              images: [
+                {
+                  src: "/achievements/design-patent-contest-award.jpg",
+                  alt: "賞状 令和7年度デザインパテントコンテスト 優秀賞（意匠登録出願支援対象）",
+                },
+              ],
             },
             { when: "入賞", title: "NTT系企業のLLMハッカソン 入賞" },
             { when: "決勝進出", title: "東京大学 松尾・岩澤研究室 LLM講座 決勝進出" },
@@ -412,19 +430,22 @@ const dictionaries: Record<Locale, Dictionary> = {
         {
           label: "講座・プログラム",
           items: [
-            { when: "修了", title: "東京大学 松尾・岩澤研究室 GCI" },
-            { when: "修了", title: "東京大学 松尾・岩澤研究室 深層学習／DL基礎講座 2026 Spring" },
-            { when: "修了", title: "三菱UFJ主催 顧客価値共創プログラム" },
-            { when: "受講", title: "松尾研 Physical AI 基礎編" },
-            { when: "2026.09", title: "松尾研 Physical AI 応用編1 課題提出" },
             {
-              when: "2026.11.30",
-              title: "東京大学 松尾・岩澤研究室 Physical AI 応用編1（2026 Summer） 修了",
-              image: {
-                src: "/achievements/utokyo-physical-ai-applied1-completion.jpg",
-                alt: "修了証（東京大学 Physical AI 応用編1 2026 Summer）",
-              },
+              when: "修了",
+              title: "東京大学 松尾・岩澤研究室の講座 8講座 修了",
+              tags: [
+                "GCI",
+                "Physical AI 基礎編",
+                "Physical AI 応用編1",
+                "LLM講座 応用編",
+                "AI経営寄付講座 2026",
+                "Deep Learning基礎講座",
+                "金融市場取引",
+                "機械学習",
+              ],
             },
+            { when: "修了", title: "三菱UFJ主催 顧客価値共創プログラム" },
+            { when: "2026.09", title: "松尾研 Physical AI 応用編1 課題提出" },
           ],
         },
       ],
@@ -663,30 +684,40 @@ const dictionaries: Record<Locale, Dictionary> = {
           items: [
             {
               when: "2026.11.30",
-              title: "Physical AI Advanced 1 (2026 Summer), Matsuo-Iwasawa Lab, University of Tokyo — Award of Excellence",
-              note: "Awarded for outstanding results in the course run by the Matsuo-Iwasawa Lab, Graduate School of Engineering, University of Tokyo.",
-              image: {
-                src: "/achievements/utokyo-physical-ai-applied1-award.jpg",
-                alt: "Award of Excellence certificate, Physical AI Advanced 1 (2026 Summer), University of Tokyo",
-              },
+              title: "Physical AI Advanced 1 (2026 Summer), Matsuo-Iwasawa Lab, University of Tokyo — Completed with Award of Excellence",
+              note: "Completed the course run by the Matsuo-Iwasawa Lab, Graduate School of Engineering, University of Tokyo, and received the Award of Excellence for outstanding results.",
+              images: [
+                {
+                  src: "/achievements/utokyo-physical-ai-applied1-award.jpg",
+                  alt: "Award of Excellence certificate, Physical AI Advanced 1 (2026 Summer), University of Tokyo",
+                },
+                {
+                  src: "/achievements/utokyo-physical-ai-applied1-completion.jpg",
+                  alt: "Certificate of completion, Physical AI Advanced 1 (2026 Summer), University of Tokyo",
+                },
+              ],
             },
             {
               when: "2026.07",
               title: "Design Registration No. 1832319 — Dumbbell shaft",
               note: "A dumbbell shaft design with an asymmetric, ridged profile. Registered on 16 July 2026, with me as creator and right holder.",
-              image: {
-                src: "/achievements/design-registration-1832319.jpg",
-                alt: "Certificate of Design Registration No. 1832319 (dumbbell shaft)",
-              },
+              images: [
+                {
+                  src: "/achievements/design-registration-1832319.jpg",
+                  alt: "Certificate of Design Registration No. 1832319 (dumbbell shaft)",
+                },
+              ],
             },
             {
               when: "2026.03.16",
               title: "Design Patent Contest — Award of Excellence (selected for design registration filing support)",
               note: "Organised by MEXT, the Japan Patent Office, the Japan Patent Attorneys Association, and INPIT. Awarded for the dumbbell shaft design above — turning a shape idea into something concrete and protecting it as intellectual property.",
-              image: {
-                src: "/achievements/design-patent-contest-award.jpg",
-                alt: "Award certificate, FY2025 Design Patent Contest — Award of Excellence",
-              },
+              images: [
+                {
+                  src: "/achievements/design-patent-contest-award.jpg",
+                  alt: "Award certificate, FY2025 Design Patent Contest — Award of Excellence",
+                },
+              ],
             },
             { when: "Award", title: "Prize winner, LLM hackathon hosted by an NTT group company" },
             { when: "Finalist", title: "LLM course competition, Matsuo-Iwasawa Lab, University of Tokyo" },
@@ -705,19 +736,22 @@ const dictionaries: Record<Locale, Dictionary> = {
         {
           label: "Courses & programs",
           items: [
-            { when: "Completed", title: "GCI — Matsuo-Iwasawa Lab, University of Tokyo" },
-            { when: "Completed", title: "Deep Learning Fundamentals 2026 Spring — Matsuo-Iwasawa Lab" },
-            { when: "Completed", title: "Customer Value Co-Creation Program — hosted by MUFG" },
-            { when: "Attended", title: "Physical AI Fundamentals — Matsuo Lab" },
-            { when: "2026.09", title: "Physical AI Advanced 1 — assignment submitted" },
             {
-              when: "2026.11.30",
-              title: "Physical AI Advanced 1 (2026 Summer), Matsuo-Iwasawa Lab, University of Tokyo — Completed",
-              image: {
-                src: "/achievements/utokyo-physical-ai-applied1-completion.jpg",
-                alt: "Certificate of completion, Physical AI Advanced 1 (2026 Summer), University of Tokyo",
-              },
+              when: "Completed",
+              title: "Matsuo-Iwasawa Lab, University of Tokyo — 8 courses completed",
+              tags: [
+                "GCI",
+                "Physical AI Fundamentals",
+                "Physical AI Advanced 1",
+                "LLM Course — Advanced",
+                "AI Management Endowed Course 2026",
+                "Deep Learning Fundamentals",
+                "Financial Market Trading",
+                "Machine Learning",
+              ],
             },
+            { when: "Completed", title: "Customer Value Co-Creation Program — hosted by MUFG" },
+            { when: "2026.09", title: "Physical AI Advanced 1 — assignment submitted" },
           ],
         },
       ],
