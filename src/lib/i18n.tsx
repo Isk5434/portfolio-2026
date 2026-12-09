@@ -432,7 +432,7 @@ const dictionaries: Record<Locale, Dictionary> = {
           items: [
             {
               when: "修了",
-              title: "東京大学 松尾・岩澤研究室の講座 8講座 修了",
+              title: "東京大学 松尾・岩澤研究室の講座 7講座 修了",
               tags: [
                 "GCI",
                 "Physical AI 基礎編",
@@ -440,8 +440,7 @@ const dictionaries: Record<Locale, Dictionary> = {
                 "LLM講座 応用編",
                 "AI経営寄付講座 2026",
                 "Deep Learning基礎講座",
-                "金融市場取引",
-                "機械学習",
+                "金融市場取引・機械学習",
               ],
             },
             { when: "修了", title: "三菱UFJ主催 顧客価値共創プログラム" },
@@ -737,7 +736,7 @@ const dictionaries: Record<Locale, Dictionary> = {
           items: [
             {
               when: "Completed",
-              title: "Matsuo-Iwasawa Lab, University of Tokyo — 8 courses completed",
+              title: "Matsuo-Iwasawa Lab, University of Tokyo — 7 courses completed",
               tags: [
                 "GCI",
                 "Physical AI Fundamentals",
@@ -745,8 +744,7 @@ const dictionaries: Record<Locale, Dictionary> = {
                 "LLM Course — Advanced",
                 "AI Management Endowed Course 2026",
                 "Deep Learning Fundamentals",
-                "Financial Market Trading",
-                "Machine Learning",
+                "Financial Market Trading & Machine Learning",
               ],
             },
             { when: "Completed", title: "Customer Value Co-Creation Program — hosted by MUFG" },
